@@ -2,9 +2,11 @@
 
 A transparent, glass-inspired Kvantum widget theme for Qt5/Qt6 and KDE Plasma 5/6.
 
-## Author
+## Authors
 
-Victor Calles
+- Victor Calles
+- Dan Denkijin
+- Owl Alpha
 
 ## License
 
